@@ -37,6 +37,6 @@ Kasutusel on tihvtid A0 ja D9.
 
 ***
 
-### 👤 Autor
-Yna Antonenko
+## 👤 Autor
+### Yuna Antonenko
 Projekt loodud Arduino kursuse raames (10 tundi)
