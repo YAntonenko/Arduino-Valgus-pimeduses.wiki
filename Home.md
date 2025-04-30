@@ -30,7 +30,7 @@ Arduino:
 Kasutusel on tihvtid A0 ja D9.
 
 
-##🔧 Tinkercadi simulatsioon
+## 🔧 Tinkercadi simulatsioon
 [Vaata Tinkercadi simulatsiooni](https://www.tinkercad.com/things/aLMUwFq5lLg-light-in-the-darkness-/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits)
 ![image](https://github.com/user-attachments/assets/a6461e9b-8769-4673-b6ba-91e3e3355ad4)
 
