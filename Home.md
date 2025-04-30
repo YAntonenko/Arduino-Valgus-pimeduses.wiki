@@ -6,11 +6,15 @@ Selles projektis kustub LED valguse olemasolul ja öösel süttib LED automaatse
 
 ## 🛠 Kasutatud komponendid
 
-### • Arduino Uno R3
-### • LED
-### • Takisti
-### • Ühendjuhtmed
-### • Fototakistiandur
+• Arduino Uno R3
+
+• LED
+
+• Takisti
+
+• Ühendjuhtmed
+
+• Fototakistiandur
 
 ## 🔌 Ühendusskeem
 ### Fototakisti (LDR):
