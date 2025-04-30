@@ -6,26 +6,26 @@ Selles projektis kustub LED valguse olemasolul ja öösel süttib LED automaatse
 
 ## 🛠 Kasutatud komponendid
 
-Arduino Uno R3
-LED
-Takisti
-Ühendjuhtmed
-Fototakistiandur
+### • Arduino Uno R3
+### • LED
+### • Takisti
+### • Ühendjuhtmed
+### • Fototakistiandur
 
 ## 🔌 Ühendusskeem
-Fototakisti (LDR):
+### Fototakisti (LDR):
 Üks tihvt on ühendatud 5 V-ga (punase juhtme kaudu).
 
-Teine väljund on ühendatud:
+### Teine väljund on ühendatud:
 Analoogsisend A0 Arduinol (sinine juhe).
 Samuti läbi takisti (10 kΩ) GND-sse (must juhe).
 See jagab pinge ja Arduino mõõdab seda A0-s.
 
-Valgusdiood (LED):
+### Valgusdiood (LED):
 Anood (pikk ots) on ühendatud digitaalse klemmiga D9 takisti (~220 oomi) kaudu
 Katood (lühike ots) GND-ga (must juhe).
 
-Arduino:
+### Arduino:
 5V toide ja GND on plaadiga ühendatud.
 Kasutusel on tihvtid A0 ja D9.
 
