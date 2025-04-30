@@ -39,7 +39,7 @@ Kasutusel on tihvtid A0 ja D9.
 ![image](https://github.com/user-attachments/assets/a6461e9b-8769-4673-b6ba-91e3e3355ad4)
 
 ## 🖇️ Tinkercadi code
-[valgus-pimeduses.ino](https://github.com/user-attachments/files/19981607/valgus-pimeduses.ino.txt)
+
 
 
 
