@@ -39,7 +39,8 @@ Kasutusel on tihvtid A0 ja D9.
 ![image](https://github.com/user-attachments/assets/a6461e9b-8769-4673-b6ba-91e3e3355ad4)
 
 ## 🖇️ Tinkercadi code
-`int light = 0; 
+`
+int light = 0; 
 
 void setup() {
     // put your setup code here, to run once:
@@ -66,7 +67,9 @@ void loop() {
         digitalWrite(7,HIGH); // Turn  LED on
     }
     delay(1000); // don't spam the computer!
-}`
+}
+`
+
 ***
 
 ## 👤 Autor
