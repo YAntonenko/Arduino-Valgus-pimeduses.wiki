@@ -35,7 +35,7 @@ Kasutusel on tihvtid A0 ja D9.
 
 
 ## 🔧 Tinkercadi simulatsioon
-[Vaata Tinkercadi simulatsiooni](https://www.tinkercad.com/things/aLMUwFq5lLg-light-in-the-darkness-/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits)
+[Vaata Tinkercadi simulatsiooni](https://www.tinkercad.com/things/aLMUwFq5lLg-light-in-the-darkness-/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=15d0xNPKGqOJUbtGw3evuaVV89mL0YSlxjM9cejfkfI)
 ![image](https://github.com/user-attachments/assets/a6461e9b-8769-4673-b6ba-91e3e3355ad4)
 
 ## 🖇️ Tinkercadi code
